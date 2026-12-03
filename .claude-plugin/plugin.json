@@ -1,10 +1,11 @@
 {
   "name": "prosimulo-ai-data",
   "displayName": "ProSimulo AI Data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save, organize, and retrieve selected information from AI conversations using your ProSimulo AI Data account. Review and confirm proposed changes before they are saved.",
   "author": {"name": "PROSIMULO LLC", "email": "admin@prosimulo.com", "url": "https://prosimulo.ai"},
   "homepage": "https://prosimulo.ai",
+  "privacyPolicyUrl": "https://prosimulo.ai/privacy",
   "repository": "https://github.com/rcgore/prosimulo-claude-plugin",
   "license": "Proprietary"
 }
