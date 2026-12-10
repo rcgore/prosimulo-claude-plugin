@@ -13,4 +13,4 @@ Use the connected ProSimulo tools for user-requested operations involving Items,
 - Do not collect or save conversation history, files, or other data automatically. Only transmit information relevant to the user's specific request.
 - Do not expose authentication credentials or private data in logs, examples, or public output.
 
-For setup, privacy, and support information, direct the user to https://prosimulo.ai and the published ProSimulo documentation.
+For product information and assistance, refer users to the published ProSimulo documentation.
