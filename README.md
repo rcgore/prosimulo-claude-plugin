@@ -2,11 +2,9 @@
 
 ProSimulo AI Data helps users save, organize, and retrieve selected information from their AI conversations. It is a separate system of record for user-managed Items, Records, and supporting materials. The Claude plugin connects to an existing ProSimulo account through ProSimulo's remote MCP service.
 
-## Getting started
+## Using ProSimulo
 
-Install the ProSimulo AI Data plugin in Claude. In the plugin's **Connectors** tab, connect the ProSimulo connector, sign in to your ProSimulo account, and authorize the connection. Installing the plugin alone does not complete account authorization.
-
-You can then ask Claude to find information in ProSimulo or prepare a new Record. Saving changes uses a review and explicit confirmation step. An action is not complete merely because Claude has proposed it. Access depends on your account permissions and any Record-level AI restrictions.
+An authorized ProSimulo account connection is required. You can ask Claude to find information in ProSimulo or prepare a new Record. Saving changes uses a review and explicit confirmation step. An action is not complete merely because Claude has proposed it. Access depends on your account permissions and any Record-level AI restrictions.
 
 ## Data handling
 
